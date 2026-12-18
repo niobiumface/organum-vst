@@ -2,6 +2,8 @@
 
 Drawbar organ instrument built from bones: cathedral pipes, a tonewheel and a regal in one engine, nine drawbars from 16' to 1', four temperaments, celeste, wind, tremulant, percussion, a 16'/32' pedal bourdon, drive, a Leslie-style rotor and a long nave reverb. The bone pipes glow and blow dust with the partials, the rose window turns with the rotor. 21 factory presets from BONE CHAPEL to LAST RITES.
 
+<img src="docs/screenshot.png" alt="Organum plugin window" width="720">
+
 Free VST3 instrument for Windows by [n-f.pro](https://n-f.pro/tools/organum/). Requirements: Windows 10/11 x64; 64-bit DAW with VST3 instrument support (MIDI input) or the Standalone x64 executable; Built with C++20 & JUCE.
 
 ## Download
